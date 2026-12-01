@@ -49,7 +49,7 @@ Dedicated ISP Proxies are provided as static IPs mapped to specific gateway port
 ### Basic Setup Flow (Self-Service)
 
 1. **Purchase and configure IPs.** Select locations and ASNs in the dashboard. Each IP is assigned to a dedicated port.
-2. **Create proxy credentials.** Generate a username and password in the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/).
+2. **Create proxy credentials.** Generate a username and password in the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877).
 3. **Send a test request.** Route traffic through the gateway and assigned port:
    ```bash
    curl -x https://disp.oxylabs.io:8001 -U user-USERNAME:PASSWORD https://ip.oxylabs.io/location
@@ -140,4 +140,4 @@ For detailed configuration, advanced usage, and multi-language code examples, ch
 
 ## Contact us
 
-If you have questions or need support, reach out to us at support@oxylabs.io, or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise-related inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out to us at support@oxylabs.io, or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise-related inquiries, contact your dedicated account manager.
