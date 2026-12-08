@@ -7,8 +7,6 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
-# Dedicated ISP Proxies
-
 - [What are Dedicated ISP Proxies?](#what-are-dedicated-isp-proxies)
     + [Core Features](#core-features)
 - [How Dedicated ISP Proxies Work](#how-dedicated-isp-proxies-work)
@@ -21,6 +19,9 @@
 - [Fair Usage Policy](#fair-usage-policy)
 - [Learn More](#learn-more)
 - [Contact Us](#contact-us)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
 
 This repository provides a technical overview of how Oxylabs [Dedicated ISP Proxies](https://oxylabs.io/products/dedicated-isp-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) work, how they differ from other proxy types, and when they are best suited for scraping and automation workloads.
 
@@ -129,6 +130,54 @@ To ensure stability and prevent any potential traffic abuse, the concurrent sess
 
 - **Until 100 GBs per 1 Dedicated ISP proxy in a month is reached**, concurrent sessions are limited to 100 per 1 Dedicated ISP Proxy.
 - **If 100 GBs per 1 Dedicated ISP proxy is reached**, concurrent sessions are reduced to 10 per 1 Dedicated ISP Proxy for the remainder of the billing cycle.
+
+## Practical use cases
+
+| Use case | Why a dedicated ISP proxy suits it |
+| --- | --- |
+| Account management across markets | The IP never changes, so a session is not flagged for moving |
+| Long-running sessions | Unlimited-duration sessions, with no rotation to work around |
+| Sneaker and ticket releases | ISP speed with residential legitimacy, and an address nobody else is using |
+| Ad verification in one market | A stable, local IP that looks like a resident of that market |
+| Price monitoring on sensitive targets | Datacenter speed without the datacenter IP range |
+| Anything billed per IP rather than per GB | Unlimited bandwidth under the fair usage policy |
+
+## Why choose Oxylabs?
+
+- **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
+- **Protocols you already use:** HTTP, HTTPS and SOCKS5, authenticated with a username and password or by whitelisting your IP.
+- **Ethically sourced:** the residential pool is built from informed, consenting participants, and Oxylabs is a founding member of the Ethical Web Data Collection Initiative.
+- **Transparent pricing:** see [pricing](https://oxylabs.io/products/static-residential-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) for the current per-GB and per-IP rates.
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### How is a dedicated ISP proxy different from a residential proxy?
+
+A residential proxy rotates through a large pool of household IPs; a dedicated ISP proxy is a single
+static address, assigned by an ISP and used by you alone. One is for breadth, the other for a stable
+identity.
+
+### Are these the same as static residential proxies?
+
+Yes — static residential proxies and ISP proxies are two names for the same kind of address. The
+"Dedicated" part means the IP is not shared with other customers.
+
+### How long can a session last?
+
+As long as you need. These are static addresses, so there is no rotation and no session timeout to
+design around.
+
+### What are the limits?
+
+They are set by the fair usage policy, covered above: a concurrent-session allowance per purchased
+proxy, which is reduced once a proxy passes its monthly data allowance.
+
+### Which protocols are supported?
+
+HTTP, HTTPS and SOCKS5, as listed under Available protocols above.
 
 ## Learn more
 
