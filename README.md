@@ -147,7 +147,7 @@ To ensure stability and prevent any potential traffic abuse, the concurrent sess
 - **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
 - **Protocols you already use:** HTTP, HTTPS and SOCKS5, authenticated with a username and password or by whitelisting your IP.
 - **Ethically sourced:** the residential pool is built from informed, consenting participants, and Oxylabs is a founding member of the Ethical Web Data Collection Initiative.
-- **Transparent pricing:** see [pricing](https://oxylabs.io/products/static-residential-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) for the current per-GB and per-IP rates.
+- **Transparent pricing:** see [pricing](https://oxylabs.io/pricing/isp-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) for the current per-GB and per-IP rates.
 - **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
