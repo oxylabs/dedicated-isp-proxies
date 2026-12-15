@@ -1,5 +1,5 @@
 # Dedicated ISP Proxies
-[![dedicated-isp-proxies](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/1-dedicated-isp-proxies.png)](https://oxylabs.io/products/dedicated-isp-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&utm_campaign=banner&groupid=877)
+[![dedicated-isp-proxies](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/1-dedicated-isp-proxies.png)](https://oxylabs.io/products/isp-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
@@ -23,7 +23,7 @@
 - [Why choose Oxylabs?](#why-choose-oxylabs)
 - [FAQ](#faq)
 
-This repository provides a technical overview of how Oxylabs [Dedicated ISP Proxies](https://oxylabs.io/products/dedicated-isp-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) work, how they differ from other proxy types, and when they are best suited for scraping and automation workloads.
+This repository provides a technical overview of how Oxylabs [Dedicated ISP Proxies](https://oxylabs.io/products/isp-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) work, how they differ from other proxy types, and when they are best suited for scraping and automation workloads.
 
 ## What are Dedicated ISP Proxies?
 
@@ -147,7 +147,7 @@ To ensure stability and prevent any potential traffic abuse, the concurrent sess
 - **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
 - **Protocols you already use:** HTTP, HTTPS and SOCKS5, authenticated with a username and password or by whitelisting your IP.
 - **Ethically sourced:** the residential pool is built from informed, consenting participants, and Oxylabs is a founding member of the Ethical Web Data Collection Initiative.
-- **Transparent pricing:** see [pricing](https://oxylabs.io/products/static-residential-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) for the current per-GB and per-IP rates.
+- **Transparent pricing:** see [pricing](https://oxylabs.io/pricing/isp-proxies?utm_source=github&utm_medium=referral&utm_content=dedicated-isp-proxies&groupid=877) for the current per-GB and per-IP rates.
 - **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
